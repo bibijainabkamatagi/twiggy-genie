@@ -1,0 +1,8 @@
+{
+  "name": "twiggy-genie-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twiggy Genie emergency MVP: food discovery, cart, guarded checkout and MCP-compatible tools endpoint",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
